@@ -1,0 +1,5 @@
+Badminton Court Timer
+Version: 0.2.0
+Package date: 2026-12-02
+Package filename: Badminton_Court_Timer_Web_App_v0.2.0_2026-12-02.zip
+Deployment target: GitHub Pages / installable mobile progressive web app

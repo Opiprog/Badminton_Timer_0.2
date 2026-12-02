@@ -1,0 +1,21 @@
+BADMINTON COURT TIMER v0.2.0 — QUICK START
+Package date: 2026-12-02
+Target repository: https://github.com/Opiprog/Badminton-timer
+
+1. Extract Badminton_Court_Timer_Web_App_v0.2.0_2026-12-02.zip.
+2. Open the extracted folder and select ALL contents.
+3. In the GitHub repository choose Code → Add file → Upload files.
+   If the repository is empty, click “uploading an existing file”.
+4. Upload the extracted contents (not just the ZIP) and commit to main.
+5. Confirm index.html is at the TOP LEVEL of the repository.
+6. Open Settings → Pages.
+7. Select Deploy from a branch → main → / (root) → Save.
+8. When published, open https://opiprog.github.io/Badminton-timer/ in Chrome on Android.
+9. Choose Install app / Add to Home screen.
+10. Open the installed Court Timer and press START once to enable sound.
+
+IMPORTANT
+- This is a mobile web app. It does not need an APK build or GitHub Actions workflow.
+- Keep media volume up.
+- Test speech, alarms and offline mode before the event.
+- Offline use becomes available after the app has loaded successfully online.

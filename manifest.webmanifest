@@ -1,0 +1,29 @@
+{
+  "id": "./",
+  "name": "Badminton Court Timer",
+  "short_name": "Court Timer",
+  "description": "Badminton game and changeover timer with spoken game numbers, alarms and offline support.",
+  "version": "0.2.0",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#063f1d",
+  "theme_color": "#063f1d",
+  "categories": ["sports", "utilities"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

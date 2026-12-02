@@ -1,0 +1,10 @@
+{
+  "name": "badminton-court-timer",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/timer-engine.test.mjs",
+    "serve": "python3 -m http.server 8000"
+  }
+}

@@ -1,0 +1,33 @@
+GITHUB REPOSITORY CHECKLIST
+
+Repository: https://github.com/Opiprog/Badminton-timer
+
+After upload, the repository root must show at least:
+[ ] index.html
+[ ] app.js
+[ ] timer-engine.js
+[ ] styles.css
+[ ] manifest.webmanifest
+[ ] service-worker.js
+[ ] icons/
+[ ] README.md
+[ ] VERSION.txt
+[ ] .nojekyll
+
+GitHub Pages:
+[ ] Settings → Pages
+[ ] Source: Deploy from a branch
+[ ] Branch: main
+[ ] Folder: / (root)
+[ ] Published address opens successfully
+
+Android test:
+[ ] Install app / Add to Home screen works
+[ ] START enables audio
+[ ] “Game 1” is spoken
+[ ] Warning beeps play at 10–1 seconds
+[ ] “End of Game 1” and end alarm play
+[ ] Changeover automatically progresses to Game 2
+[ ] Pause/Resume preserves remaining time
+[ ] Full screen works
+[ ] App reloads while offline after first online load
